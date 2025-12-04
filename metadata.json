@@ -1,0 +1,5 @@
+{
+  "name": "Cable Connect TMA",
+  "description": "A Telegram Mini App MVP for the Cable Connect untangling puzzle game. Features drag-and-drop gameplay, intersection detection, and monetization hooks.",
+  "requestFramePermissions": []
+}
